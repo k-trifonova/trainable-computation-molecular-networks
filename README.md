@@ -16,8 +16,6 @@ pip install -r requirements.txt
 
 **Note on `eqtk`:** The chemical equilibrium solver [`eqtk`](https://eqtk.github.io) computes all equilibrium concentrations. It is listed in `requirements.txt` and installed by the command above.
 
-The figures use the font Helvetica Neue. If it is not installed, matplotlib falls back to its default font; the results are unchanged.
-
 ---
 
 ## Repository structure
