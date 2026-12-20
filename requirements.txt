@@ -1,0 +1,12 @@
+# Tested with Python 3.11.5; tested versions in parentheses.
+numpy>=1.21.0          # (1.26.4)
+scipy>=1.7.0           # (1.16.2)
+matplotlib>=3.4.0      # (3.8.0)
+pandas>=1.3.0          # (2.1.4)
+eqtk                   # (0.1.3)  chemical equilibrium solver
+scikit-learn>=0.24.0   # (1.2.2)  Iris dataset, Fig. 3d
+numba>=0.55.0          # (0.59.0) stochastic simulations, Fig. 4
+joblib>=1.0            # (1.2.0)  parallel parameter scans, Figs. S2 and S3
+tqdm>=4.62.0           # (4.65.0)
+jupyter>=1.0.0
+ipython>=7.0.0
