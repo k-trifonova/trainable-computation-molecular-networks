@@ -80,7 +80,7 @@ Each notebook has switches at the top to recompute its training runs instead of 
 | 10 | `RECOMPUTE_HEATMAP = True` | ~2 min |
 | 11 | `RERUN_TRAINING = True` | ~25 min |
 
-Retraining reproduces the saved runs. In the two longest runs, Fig. 5a (70,000 epochs) and Fig. 6a(ii) (50,000 epochs), rounding differences accumulate to ~1e-8 in the trained totals and ~0.2% in the plotted output, respectively. Fig. 4 uses stochastic simulations, so rerunning notebook 03 gives statistically equivalent histograms.
+Retraining reproduces the saved runs. Fig. 4 uses stochastic simulations, so rerunning notebook 03 gives statistically equivalent histograms.
 
 ---
 
